@@ -173,7 +173,7 @@ document.querySelectorAll("[data-enquire]").forEach(function(button) {
   button.addEventListener("click", function() {
     const product = button.dataset.enquire;
 
-    const message = "Hello GoldenCrust Bakery. I want to enquire about " + product + ".";
+    const message = "Hello JOS Bakery. I want to enquire about " + product + ".";
 
     const url = "https://wa.me/" + WHATSAPP_NUMBER +
       "?text=" + encodeURIComponent(message);
@@ -202,7 +202,7 @@ document.getElementById("checkout-form").addEventListener("submit", function(eve
 
   let total = 0;
 
-  let message = "HELLO GOLDENCRUST BAKERY!\n\n";
+  let message = "HELLO JOS BAKERY!\n\n";
   message += "NEW ORDER\n\n";
   message += "Customer: " + customerName + "\n";
   message += "Phone: " + customerPhone + "\n";
@@ -229,4 +229,4 @@ document.getElementById("checkout-form").addEventListener("submit", function(eve
 // START
 updateCart();
 
-console.log("GoldenCrust Bakery loaded successfully.");
+console.log("JOS Bakery loaded successfully.");
